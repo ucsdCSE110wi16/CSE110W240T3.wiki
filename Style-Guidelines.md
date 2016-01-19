@@ -30,6 +30,9 @@ Classes should be named in upper camel case, with K&R braces:
         }
     }
 
+### Commenting
+Use common sense when commenting. You should describe how to use a class you define. Function arguments that aren't self explanatory should be commented. 
+
 ### Exceptions
 Utilize checked exceptions for **commonly expected, manageable errors**. Use unchecked `RuntimeException` or a sublcass of `RuntimeException` for **unexpected, unmanageable errors**.
 
