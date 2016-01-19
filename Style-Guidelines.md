@@ -1,4 +1,3 @@
-# Style Guidelines
 This project loosely adheres to [Google Java Style](https://google.github.io/styleguide/javaguide.html).  
 
 ### Whitespace
