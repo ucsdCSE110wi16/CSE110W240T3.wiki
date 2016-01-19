@@ -38,7 +38,7 @@ Utilize checked exceptions for **commonly expected, manageable errors**. Use unc
         private String username;
         private Password password;
 
-        public ParseClient(URL endpoint, String username, Password password) {
+        public CloudServiceClient(URL endpoint, String username, Password password) {
             if(endpoint == null || username == null || password == null) {
                 throw new IllegalArgumentException("Arguments cananot be null");
             }
