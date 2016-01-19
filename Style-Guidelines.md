@@ -50,10 +50,14 @@ Utilize checked exceptions for **commonly expected, manageable errors**. Use unc
         public void connect() throws IOException {
             SomeSocket socket = new Socket(endpoint);
             if(!socket.connect()) {
-                throw new IOException("Unable to open Socket"); // throw a Checked Exception
+                throw new IOException("Unable to open Socket"); // Throw a Checked IOException
+                /*
+                  Any function calling connect() must try-catch it, 
+                  or mark itself as throws IOException
+                 */
             }
             SomeObject object = null;
-            object.thisThrowsNPE(); // Throws a Runtime Exception
+            object.thisThrowsNPE(); // Null access throws NullPointer Exception
         }
     }
 
