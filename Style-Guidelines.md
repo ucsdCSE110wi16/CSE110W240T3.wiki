@@ -679,13 +679,6 @@ This project loosely adheres to [Google Java Style](https://google.github.io/sty
 Use **4 spaces for tabs.**
 This differs from Google in that they prefer 2 spaces for tabs.
 
-### Variables
-Variables should be named in lower camel case:
-
-    int maxCount = 10;
-    short minCount = 0;
-
-Prefixes and suffixes such as: `mInstanceVar` and `_memberVar` should **not** be used.
 ### Functions
 Functions are also declared in lower camel case, with arguments in camel case:
 
