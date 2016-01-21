@@ -1,6 +1,10 @@
-Actual Google's Android code guidelines: https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md
+Actual Google's [Android code guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
 
 Below is just general java code guideline:
+
+
+
+
 
 This project loosely adheres to [Google Java Style](https://google.github.io/styleguide/javaguide.html).  
 
