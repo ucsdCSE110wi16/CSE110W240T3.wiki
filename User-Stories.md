@@ -1,6 +1,4 @@
-User Stories
-
-(HIGH PRIORITY)
+## High Priority
 
 1. User must be able to either scan or manually submit foods/ingredients 
 1. User must be able to add food and/or ingredients to separate containers (ie. fridge, pantry, freezer)
@@ -10,10 +8,10 @@ User Stories
 5. User must be able to specify what kind of container item is being stored to (ie. public vs private containers)
 6. User must be notified of upcoming expiration dates through Android top-bar notifications
 
-(MEDIUM PRIORITY)
+## Medium Priority
 1. As a daily user, I would like to invite my housemates to be able to share one container either through bluetooth or wifi
 2. As the home cook, it would be useful to see what current recipes are available within my container
 
-(LOW PRIORITY)
+## Low Priority
 1. As the grocery shooper, it would be convenient to know where my specific food/ingredient was sold from (for repurchasing)
 2. As a daily user, it would be nice to have the application be visually pleasing
