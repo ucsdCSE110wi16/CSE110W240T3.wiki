@@ -7,7 +7,7 @@ _Member_            | _Position_     | _Current Task_                           
 :------------------ | :------------- | :---------------------------------------- |
 Brain Kim           | Backend Dev    |                                           |
 Phuong Nguyen       | Full Stack Dev | List Mechanics (Recycler Views and Cards) |
-David Zech          | Full Stack Dev | Parse Classes and UI Adapter |
+David Zech          | Full Stack Dev | Parse Classes and UI Adapter              |
 Kevin Wong          | Backend Dev    |                                           |
 Theano Georgoulakis | Frontend Dev   |                                           |
 Jimmy Gong          | Backend Dev    |                                           |
