@@ -1,3 +1,5 @@
+### Schedule
+Click [here](https://github.com/ucsdCSE110wi16/CSE110W240T3/wiki/Schedule) to view the schedule
 
 ### Member Positions and Current Tasks
 
