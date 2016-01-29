@@ -1,2 +1,11 @@
-Welcome to the wiki!  
-Checkout the pages on the sidebar to the right to get started.
+
+### Member Positions and Current Tasks
+
+_Member_            | _Position_     | _Current Task_                            |
+:------------------ | :------------- | :---------------------------------------- |
+Brain Kim           | Backend Dev    |                                           |
+Phuong Nguyen       | Full Stack Dev | List Mechanics (Recycler Views and Cards) |
+David Zech          | Full Stack Dev |                                           |
+Kevin Wong          | Backend Dev    |                                           |
+Theano Georgoulakis | Frontend Dev   |                                           |
+Jimmy Gong          | Backend Dev    |                                           |
