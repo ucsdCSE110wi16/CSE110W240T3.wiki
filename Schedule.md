@@ -13,13 +13,13 @@
     - [ ] Generated Categories: Dairy, Fruits, Vegetables, Protein, Grains, Oils...
   - [ ] Work with Material Design and custom animations
     - [ ] CardViews
-    - [ ] Use ListView or RecyclerViews
+    - [x] Use ListView or RecyclerViews
   
 ### Backend
 - [ ] Integrate Parse.
   - [ ] Create a Parse Manager to handle all parse requests.
   - [ ] Handle data sent to device and back.
-  - [ ] Annonymous Users / Account-Created Users
+  - [ ] Anonymous Users / Account-Created Users
 - [ ] Research and get working database of food.
 - [ ] Create categories' backend.
   - [ ] How data is stored as categories
