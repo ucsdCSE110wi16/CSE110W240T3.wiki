@@ -9,7 +9,7 @@ The ExceptionHandler in vorph-utils directs all uncaught exceptions to "DEBUG" t
 _Member_            | _Position_     | _Current Task_                            |
 :------------------ | :------------- | :---------------------------------------- |
 Brain Kim           | Backend Dev    |                                           |
-Phuong Nguyen       | Full Stack Dev | Drawer for navigation                     |
+Phuong Nguyen       | Full Stack Dev | Animations                                |
 David Zech          | Full Stack Dev | Parse Classes and UI Adapter              |
 Kevin Wong          | Backend Dev    |                                           |
 Theano Georgoulakis | Frontend Dev   |                                           |
