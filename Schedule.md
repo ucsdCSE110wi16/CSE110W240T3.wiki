@@ -34,7 +34,8 @@
 - [ ] Refine UI if needed.
 - [x] Categories UI integrate with List UI
 - [ ] Refine/create home screen
-- [ ] Login screen / enter details screen
+- [ ] Login screen 
+- [x] Food entry UI
 - [x] Menu option drawer or navigation panel design.
   - [ ] Can be moved to week 4
 
