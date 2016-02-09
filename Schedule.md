@@ -20,7 +20,7 @@
   - [x] Create a Parse Manager to handle all parse requests.
   - [x] Handle data sent to device and back.
   - [x] Anonymous Users / Account-Created Users
-- [-] Research and get working database of food.
+- [ ] Research and get working database of food.
 - [x] Create categories' backend.
   - [x] How data is stored as categories
   - [x] How data is retrieved
