@@ -28,7 +28,7 @@
 
 ### UI / UX
 - [x] Categories UI integrate with List UI
-- [ ] Refine/create home screen
+- [x] Refine/create home screen
 - [ ] Login screen 
 - [x] Food entry UI
 - [x] Menu option drawer or navigation panel design.
@@ -42,7 +42,7 @@
 
 ### UI / UX
 - [ ] Add a search bar for foods available?
-- [ ] Input box for food entry.
+- [x] Input box for food entry.
 - [x] Share button. Design a way to implement a sound way of sharing
   - [x] Navigation flow
   - [x] Pop ups
