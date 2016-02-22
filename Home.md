@@ -10,7 +10,7 @@ _Member_            | _Position_     | _Current Task_                           
 :------------------ | :------------- | :---------------------------------------- |
 Brain Kim           | Backend Dev    | Push Notifications                        |
 Phuong Nguyen       | Full Stack Dev | Enhancements / Bug Fixes                  |
-David Zech          | Full Stack Dev | Parse login UI, fragment stack            |
+David Zech          | Full Stack Dev | Parse login UI,                           |
 Kevin Wong          | Backend Dev    | Database Entries                          |
 Theano Georgoulakis | Frontend Dev   | UI Design                                 |
 Jimmy Gong          | Backend Dev    | New Item UI implementation                |
