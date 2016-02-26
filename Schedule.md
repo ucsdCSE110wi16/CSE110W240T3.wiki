@@ -35,7 +35,7 @@
 
 ### Backend
 - [ ] Image Parsing API for barcodes (further details later)
-- [ ] Auto list sync with parse eventually (recommended), or sync whenever user inputs/deletes an item.
+- [x] Auto list sync with parse eventually (recommended), or sync whenever user inputs/deletes an item.
 - [ ] QR Code API integration (further details later)
 
 ## _WEEK_ _6_
@@ -50,6 +50,7 @@
 
   
 ## WEEK 7/8
+- [ ] Edit/Delete Box for currently added items
 
 ### Tasks / Modules
 - [ ] Research: Get working database of food.
