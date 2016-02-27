@@ -13,4 +13,4 @@ Phuong Nguyen       | Full Stack Dev | Enhancements / Bug Fixes / Date-Picker   
 David Zech          | Full Stack Dev | Drawer Items                              |
 Kevin Wong          | Backend Dev    | Recipe FInder                             |
 Theano Georgoulakis | Frontend Dev   | UI Design, Test Cases                     |
-Jimmy Gong          | Backend Dev    | New Item UI implementation                |
+Jimmy Gong          | Frontend Dev    | New Item UI implementation                |
