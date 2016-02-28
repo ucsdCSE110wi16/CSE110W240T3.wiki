@@ -10,3 +10,10 @@
   Then the drawer slides open
   When I click on a drawer item
   Then I am taken to it's view
+
+- Given I am logged in
+  When I click the add button
+  Then a new item popup shows
+  When I click the done button
+  Then the item is saved 
+  
