@@ -1,0 +1,12 @@
+- Given I am logged in
+  and the categories are loaded
+  when I click on a category
+  Then the items under that category should be shown
+  When I click on an item
+  Then the edit dialog pops up
+
+- Given the app is loaded
+  When I click the drawer button
+  Then the drawer slides open
+  When I click on a drawer item
+  Then I am taken to it's view
