@@ -29,7 +29,7 @@
 ### UI / UX
 - [x] Categories UI integrate with List UI
 - [x] Refine/create home screen
-- [ ] Login screen 
+- [x] Login screen 
 - [x] Food entry UI
 - [x] Menu option drawer or navigation panel design.
 
@@ -41,7 +41,6 @@
 ## _WEEK_ _6_
 
 ### UI / UX
-- [ ] Add a search bar for foods available?
 - [x] Input box for food entry.
 - [x] Share button. Design a way to implement a sound way of sharing
   - [x] Navigation flow
@@ -50,17 +49,13 @@
 
   
 ## WEEK 7/8
-- [ ] Edit/Delete Box for currently added items
 
 ### Tasks / Modules
-- [ ] Research: Get working database of food.
-- [ ] Recipes
-  - [ ] Scrape data from a website containing info on food recipes.
+- [x] Research: Get working database of food.
+- [x] Recipes
+  - [x] Scrape data from a website containing info on food recipes.
   - [ ] 2nd option: Find databases and integrate them with app if needed.
-- [ ] Camera: Use regular Android Camera API or design our own interface.
-- [ ] Share Option: Bluetooth / Geo Location integration.
-  - [ ] Enable users to share info with people in parse database.
-    - Parse User permissions has to be modified to allow this.
+- [x] Camera: Use regular Android Camera API or design our own interface.
 
 ## WEEK 9
 
@@ -68,5 +63,11 @@
 
 
 ## WEEK 10
+- [ ] Add a search bar for foods available?
+- [ ] Edit/Delete Box for currently added items
+- [ ] Bug fixes and presentation preparation
+- [ ] Share Option: Bluetooth / Geo Location integration.
+  - [ ] Enable users to share info with people in parse database.
+    - Parse User permissions has to be modified to allow this.
 
 ### Tasks / Modules
