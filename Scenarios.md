@@ -26,7 +26,11 @@
 
   Then a new item popup shows
 
-  When I click done
+- Given I am in a category
+  
+  When I click the new item fab
 
-  The item saves
+  Then I am taken to the new item dialog
+
+  Then the category is auto selected
   
