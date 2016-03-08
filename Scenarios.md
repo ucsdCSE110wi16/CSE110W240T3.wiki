@@ -26,7 +26,7 @@
 
   Then a new item popup shows
 
-  When I click the done button
+  When I click done
 
-  Then the item is saved 
+  The item saves
   
